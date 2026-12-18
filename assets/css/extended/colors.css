@@ -1,0 +1,76 @@
+/* ---- Accent palette (light / dark) ---- */
+:root {
+  --accent: #4f46e5;          /* indigo */
+  --accent-2: #0d9488;        /* teal */
+  --accent-soft: #eef2ff;
+  --theme: #fbfbfe;
+  --entry: #ffffff;
+  --code-bg: #f1f2f9;
+  --border: #e6e7f2;
+}
+:root[data-theme="dark"] {
+  --accent: #a5b4fc;
+  --accent-2: #5eead4;
+  --accent-soft: #272a45;
+  --theme: #15161c;
+  --entry: #1e1f28;
+  --code-bg: #2a2c38;
+  --border: #2c2e3b;
+}
+.list { background: var(--theme); }
+[data-theme="dark"] .list { background: var(--theme); }
+
+/* Hero: gradient title + accent bar */
+.home-info .entry-header h1 {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.home-info .social-icons a { color: var(--secondary); transition: color .2s; }
+.home-info .social-icons a:hover { color: var(--accent); }
+
+/* Header + nav */
+.header { border-top: 3px solid var(--accent); }
+.logo a { color: var(--accent); }
+.menu a:hover { color: var(--accent); }
+.menu .active { color: var(--accent); text-decoration-color: var(--accent-2); }
+
+/* Links in content */
+.md-content a:not(.anchor):not(.project-card) {
+  color: var(--accent);
+  text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+.md-content a:not(.anchor):not(.project-card):hover { text-decoration-color: var(--accent); }
+.md-content a.project-card { text-decoration: none; }
+.post-content h2, .post-content h3 { color: var(--primary); }
+.post-content h2::before {
+  content: ""; display: inline-block; width: 4px; height: .9em;
+  margin-inline-end: 10px; border-radius: 2px; vertical-align: -0.08em;
+  background: linear-gradient(var(--accent), var(--accent-2));
+}
+
+/* Section heads */
+.home-section-head { border-bottom: 2px solid var(--accent-soft); }
+.home-section-head h2 { color: var(--accent); }
+.home-section-head a:hover { color: var(--accent); }
+
+/* Project cards */
+.project-mark {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+}
+[data-theme="dark"] .project-mark { color: #15161c; }
+.project-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+
+/* Post cards */
+.post-entry { border-inline-start: 3px solid transparent; }
+.post-entry:hover { border-color: var(--border); border-inline-start-color: var(--accent); }
+.post-entry:hover .entry-header h2 { color: var(--accent); }
+
+/* Tags, pager, TOC */
+.post-tags a, .paginav, .pagination a {
+  background: var(--accent-soft); border-color: transparent; color: var(--accent);
+}
+.post-tags a:hover, .paginav a:hover { background: var(--accent); color: #fff; }
+.toc { background: var(--accent-soft); border-color: transparent; }
+.post-content blockquote.alert-note { background: var(--accent-soft); }
+::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }

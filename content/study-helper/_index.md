@@ -1,5 +1,8 @@
 ---
 title: Study Helper
+project: true
+weight: 5
+description: "Memorise anything with shareable tables."
 ---
 
 > [!NOTE]

@@ -1,5 +1,9 @@
 ---
 title: HyperTracker - Blood Pressure Tracker
+project: true
+weight: 7
+description: "A simple, private blood pressure log."
+shortTitle: HyperTracker
 ---
 
 > [!NOTE]

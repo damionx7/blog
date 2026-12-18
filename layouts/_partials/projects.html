@@ -1,0 +1,22 @@
+{{- /* Projects come from app sections with `project: true` in _index.md, plus data/projects.yaml for apps hosted elsewhere. Sorted by weight. */ -}}
+{{- $items := slice }}
+{{- range site.Sections }}
+  {{- if .Params.project }}
+    {{- $items = $items | append (dict "name" (.Params.shortTitle | default .Title) "url" (.Params.projectURL | default .RelPermalink) "desc" .Description "weight" .Weight) }}
+  {{- end }}
+{{- end }}
+{{- range hugo.Data.projects.external }}
+  {{- $items = $items | append (dict "name" .name "url" .url "desc" .description "weight" .weight) }}
+{{- end }}
+<div class="projects-grid">
+  {{- range sort $items "weight" }}
+  {{- $ext := hasPrefix .url "http" }}
+  <a class="project-card" href="{{ .url }}"{{ if $ext }} target="_blank" rel="noopener"{{ end }}>
+    <span class="project-mark" aria-hidden="true">{{ substr .name 0 1 }}</span>
+    <span class="project-body">
+      <span class="project-name">{{ .name }}{{ if $ext }} <span class="project-ext" aria-label="external link">↗</span>{{ end }}</span>
+      {{- with .desc }}<span class="project-desc">{{ . }}</span>{{ end }}
+    </span>
+  </a>
+  {{- end }}
+</div>

@@ -1,5 +1,8 @@
 ---
 title: Random Notifications
+project: true
+weight: 4
+description: "Random notifications through the day."
 ---
 
 Android application for getting Random Notifications through out the day.
