@@ -1,0 +1,6 @@
+sort_type: natural
+nav:
+    - index.md
+    - blog
+    - fdroid.md
+    - ...

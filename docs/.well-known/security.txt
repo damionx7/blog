@@ -1,0 +1,2 @@
+Contact: mailto:security@thedoc.eu.org
+Encryption: https://thedoc.eu.org/.well-known/public_key.asc
