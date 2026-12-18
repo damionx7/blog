@@ -1,2 +1,7 @@
 {{- /* Preload the main body weight of IBM Plex Sans (self-hosted) */ -}}
 <link rel="preload" href="{{ "fonts/ibm-plex-sans-latin-400-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{- /* Vercel Web Analytics (production builds only) */ -}}
+{{- if hugo.IsProduction }}
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+{{- end }}
