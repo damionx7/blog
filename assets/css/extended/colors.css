@@ -88,3 +88,13 @@ html, body { overflow-x: clip; } /* keep the glow from adding sideways scroll; c
 }
 [data-theme="dark"] .home-info::before { opacity: .8; }
 @media (prefers-reduced-transparency: reduce) { .home-info::before { display: none; } }
+
+/* ---- Dot grid across the page (cards and header keep their own fill) ---- */
+:root { --dot: color-mix(in srgb, var(--accent) 16%, transparent); }
+:root[data-theme="dark"] { --dot: color-mix(in srgb, var(--accent) 14%, transparent); }
+body, body.list, [data-theme="dark"] body.list {
+  background-color: var(--theme);
+  background-image: radial-gradient(var(--dot) 1px, transparent 1.4px);
+  background-size: 22px 22px;
+  background-attachment: fixed;
+}
