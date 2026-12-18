@@ -78,8 +78,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .post-content pre ::selection, .post-content pre::selection {
   background: color-mix(in srgb, var(--accent) 35%, transparent); color: inherit;
 }
-.post-content .copy-code { opacity: 0; transition: opacity .15s; }
-.post-content pre:hover .copy-code, .post-content .copy-code:focus-visible { opacity: 1; }
+/* Copy button: always visible, top right of the block (sits on div.highlight, so it does not scroll) */
+.post-content .copy-code {
+  display: block; top: 8px; right: 8px; z-index: 1;
+  font: 500 var(--fs-label)/1 var(--font-sans); letter-spacing: .02em;
+  padding: 5px 9px; border-radius: 6px; cursor: pointer;
+  color: var(--secondary); background: var(--theme); border: 1px solid var(--border);
+  opacity: .9; transition: opacity .15s, color .15s, border-color .15s;
+}
+.post-content .copy-code:hover, .post-content .copy-code:focus-visible {
+  opacity: 1; color: var(--accent); border-color: var(--accent);
+}
+.post-content .highlight pre { padding-top: 2.4em; }
 
 /* Tables */
 .post-content table { width: 100%; border-collapse: collapse; font-size: var(--fs-small); }
