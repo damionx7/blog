@@ -1,5 +1,8 @@
 ---
 title: Patient Tracker
+project: true
+weight: 9
+description: "Structured patient notes for clinicians."
 ---
 
 > [!NOTE]

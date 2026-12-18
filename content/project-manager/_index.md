@@ -1,5 +1,9 @@
 ---
 title: Project Manager - GTD
+project: true
+weight: 10
+description: "GTD-style tasks and projects."
+shortTitle: Project Manager
 ---
 
 > [!NOTE]

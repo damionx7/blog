@@ -1,5 +1,9 @@
 ---
 title: BibTex Manager
+project: true
+weight: 2
+description: "Manage BibTeX bibliographies on Android."
+shortTitle: BibTeX Manager
 ---
 
 📚 BibTeX Manager: Your Bibliography Companion

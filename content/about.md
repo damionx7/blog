@@ -1,26 +1,17 @@
 ---
 title: About
-hide:
-  - navigation
-  - toc
+ShowToc: false
+ShowReadingTime: false
+ShowBreadCrumbs: false
 ---
 
 This is a place to share my projects and findings with the world.
 
-I update my blog infrequently. To read my articles [visit blog](/blog/) or subsribe via [rss feed](/blog/index.xml).
+I update my blog infrequently. To read my articles [visit blog](/blog/) or subscribe via [rss feed](/blog/index.xml).
 
 ## Projects
 
-1. [Anki True Tag Replacer](https://github.com/damionx7/True-Tag-Replacer-Anki)  
-2. [Bibtex Manager](/bibtex-manager/)
-3. [Book Tracker](/book-tracker/)
-4. [Random Notifications](/random-notifications/)  
-5. [Study Helper](/study-helper/)  
-6. [Zettel Notes](https://www.zettelnotes.com/)
-7. [HyperTracker](/hyper-tracker/)
-8. [OPD Schedule](/opd-schedule/)
-9. [Patient Tracker](/patient-tracker/)
-10. [Project Manager](/project-manager/)
+{{< projects >}}
 
 ## Support my work
 

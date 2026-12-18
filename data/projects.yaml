@@ -1,0 +1,7 @@
+# Projects without a section on this site. Section-based projects set
+# `project: true`, `description`, `weight` in content/<app>/_index.md.
+external:
+  - name: Anki True Tag Replacer
+    url: https://github.com/damionx7/True-Tag-Replacer-Anki
+    description: Anki add-on for tags.
+    weight: 1

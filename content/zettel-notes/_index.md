@@ -1,5 +1,9 @@
 ---
 title: Zettel Notes
+project: true
+weight: 6
+description: "Markdown notes as plain files, sync optional."
+projectURL: https://www.zettelnotes.com/
 ---
 
 > [!NOTE]
