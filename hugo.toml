@@ -44,6 +44,10 @@ enableRobotsTXT = false
   [[params.socialIcons]]
     name = "rss"
     url = "/blog/index.xml"
+  [[params.socialIcons]]
+    name = "buymeacoffee"
+    title = "Support my work"
+    url = "https://www.buymeacoffee.com/dr.rohit"
 
 [[menu.main]]
   name = "Blog"
