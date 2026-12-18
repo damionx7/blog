@@ -5,11 +5,11 @@
   "outputDirectory": "public",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/monitor", "destination": "https://stats.uptimerobot.com/p8BMXHzZvA", "permanent": true },
-    { "source": "/redirect/studyhelper", "destination": "https://play.google.com/store/apps/details?id=org.eu.thedoc.shelper.studyhelper", "permanent": true },
-    { "source": "/redirect/zettel-notes", "destination": "https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes", "permanent": true },
+    { "source": "/monitor{/}?", "destination": "https://stats.uptimerobot.com/p8BMXHzZvA", "permanent": true },
+    { "source": "/redirect/studyhelper{/}?", "destination": "https://play.google.com/store/apps/details?id=org.eu.thedoc.shelper.studyhelper", "permanent": true },
+    { "source": "/redirect/zettel-notes{/}?", "destination": "https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes", "permanent": true },
     { "source": "/feed_rss_created.xml", "destination": "/blog/index.xml", "permanent": true },
-    { "source": "/blog/category/:slug*", "destination": "/categories/:slug*", "permanent": true },
-    { "source": "/fdroid/repo/:path*", "destination": "https://f-droid.thedoc.eu.org/repo/:path*", "permanent": true }
+    { "source": "/blog/category/:slug*{/}?", "destination": "/categories/:slug*", "permanent": true },
+    { "source": "/fdroid/repo/:path*{/}?", "destination": "https://f-droid.thedoc.eu.org/repo/:path*", "permanent": true }
   ]
 }
