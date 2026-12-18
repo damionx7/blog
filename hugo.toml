@@ -30,6 +30,7 @@ enableRobotsTXT = false
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowToc = true
+  TocOpen = false
   [params.assets]
     favicon = "/favicon.svg"
   [params.homeInfoParams]
@@ -69,3 +70,7 @@ enableRobotsTXT = false
   name = "About"
   url = "/about/"
   weight = 5
+
+# Class-based code highlighting, so light and dark modes get their own colours
+[markup.highlight]
+  noClasses = false
