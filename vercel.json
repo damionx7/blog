@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "installCommand": "v=$(cat .hugo-version) && curl -sSL https://github.com/gohugoio/hugo/releases/download/v$v/hugo_${v}_linux-amd64.tar.gz | tar -xz hugo",
+  "buildCommand": "./hugo --gc --minify",
+  "outputDirectory": "public",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/feed_rss_created.xml", "destination": "/blog/index.xml", "permanent": true },
+    { "source": "/blog/category/:slug*", "destination": "/categories/:slug*", "permanent": true },
+    { "source": "/fdroid/repo/:path*", "destination": "https://f-droid.thedoc.eu.org/repo/:path*", "permanent": true }
+  ]
+}

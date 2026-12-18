@@ -1,0 +1,67 @@
+baseURL = "https://thedoc.eu.org/"
+title = "Albega"
+theme = "PaperMod"
+languageCode = "en"
+timeZone = "Asia/Kolkata"
+enableRobotsTXT = false
+
+[pagination]
+  pagerSize = 10
+
+[permalinks]
+  blog = "/blog/:slug/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  env = "production"
+  defaultTheme = "auto"
+  mainSections = ["blog"]
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowToc = true
+  [params.assets]
+    favicon = "/favicon.svg"
+  [params.homeInfoParams]
+    Title = "Albega"
+    Content = "A place to share my projects and findings with the world."
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/damionx7/"
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:info@thedoc.eu.org"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/blog/index.xml"
+
+[[menu.main]]
+  name = "Blog"
+  url = "/blog/"
+  weight = 1
+[[menu.main]]
+  name = "Archive"
+  url = "/archives/"
+  weight = 2
+[[menu.main]]
+  name = "Search"
+  url = "/search/"
+  weight = 3
+[[menu.main]]
+  name = "F-Droid"
+  url = "/fdroid/"
+  weight = 4
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 5

@@ -1,0 +1,4 @@
+.post-content blockquote.alert { border-inline-start: 4px solid; padding: .6rem 1rem; }
+.post-content blockquote.alert-note { border-color: #3b82f6; }
+.post-content blockquote.alert-warning { border-color: #f59e0b; }
+.post-content .alert-heading { font-weight: 700; margin-bottom: .3rem; }

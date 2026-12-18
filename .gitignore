@@ -2,3 +2,7 @@ site
 .cache
 venv
 .venv
+public
+resources/_gen
+.hugo_build.lock
+/hugo
