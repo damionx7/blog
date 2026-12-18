@@ -29,7 +29,7 @@ enableRobotsTXT = false
   ShowCodeCopyButtons = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
-  ShowToc = true
+  ShowToc = false
   TocOpen = false
   [params.assets]
     favicon = "/favicon.svg"
