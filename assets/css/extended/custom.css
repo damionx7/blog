@@ -52,11 +52,10 @@
 .post-entry .entry-content { margin: 6px 0 8px; font-size: 14px; }
 .post-entry:hover { box-shadow: 0 4px 14px rgba(0,0,0,.06); }
 
-/* ---- Header: sticky with soft blur ---- */
+/* ---- Header: sticky, solid ---- */
 .header {
   position: sticky; top: 0; z-index: 10;
-  background: color-mix(in srgb, var(--theme) 85%, transparent);
-  backdrop-filter: saturate(180%) blur(8px);
+  background: var(--theme);
   border-bottom: 1px solid var(--border);
 }
 
