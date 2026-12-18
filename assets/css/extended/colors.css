@@ -74,3 +74,17 @@
 .toc { background: var(--accent-soft); border-color: transparent; }
 .post-content blockquote.alert-note { background: var(--accent-soft); }
 ::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+
+/* ---- Soft glow behind the home title ---- */
+html, body { overflow-x: clip; } /* keep the glow from adding sideways scroll; clip keeps the sticky header */
+.home-info { isolation: isolate; }
+.home-info::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  inset: -60px -15% -40px -20%;
+  background:
+    radial-gradient(40% 55% at 25% 45%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%),
+    radial-gradient(35% 50% at 60% 35%, color-mix(in srgb, var(--accent-2) 18%, transparent), transparent 70%);
+  filter: blur(40px);
+}
+[data-theme="dark"] .home-info::before { opacity: .8; }
+@media (prefers-reduced-transparency: reduce) { .home-info::before { display: none; } }
