@@ -63,22 +63,33 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   font-size: .84em; padding: .12em .38em; border-radius: 5px; margin: 0;
 }
 
-/* Code blocks: wrap long lines; light in light mode, dark in dark mode */
+/* Code blocks: no wrapping, long lines scroll sideways; light in light mode, dark in dark mode */
 :root { --code-block-bg: #f6f7fb; --code-block-fg: #24292f; }
 :root[data-theme="dark"] { --code-block-bg: #1b1c24; --code-block-fg: #d6d7dc; }
 .post-content pre, .post-content .highlight {
   border: 1px solid var(--border); border-radius: 10px;
 }
 .post-content .highlight pre { border: 0; }
+.post-content pre { overflow-x: auto; }
 .post-content pre code, .post-content .highlight pre code, .post-content .chroma .cl {
-  color: var(--code-block-fg); white-space: pre-wrap; overflow-wrap: anywhere;
+  color: var(--code-block-fg); white-space: pre; overflow-wrap: normal; word-break: normal;
   font-size: var(--fs-meta); line-height: 1.6;
 }
 .post-content pre ::selection, .post-content pre::selection {
   background: color-mix(in srgb, var(--accent) 35%, transparent); color: inherit;
 }
-.post-content .copy-code { opacity: 0; transition: opacity .15s; }
-.post-content pre:hover .copy-code, .post-content .copy-code:focus-visible { opacity: 1; }
+/* Copy button: always visible, top right of the block (sits on div.highlight, so it does not scroll) */
+.post-content .copy-code {
+  display: block; top: 8px; right: 8px; z-index: 1;
+  font: 500 var(--fs-label)/1 var(--font-sans); letter-spacing: .02em;
+  padding: 5px 9px; border-radius: 6px; cursor: pointer;
+  color: var(--secondary); background: var(--theme); border: 1px solid var(--border);
+  opacity: .9; transition: opacity .15s, color .15s, border-color .15s;
+}
+.post-content .copy-code:hover, .post-content .copy-code:focus-visible {
+  opacity: 1; color: var(--accent); border-color: var(--accent);
+}
+.post-content .highlight pre { padding-top: 2.4em; }
 
 /* Tables */
 .post-content table { width: 100%; border-collapse: collapse; font-size: var(--fs-small); }

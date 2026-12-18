@@ -1,0 +1,13 @@
+{{- /* Wrap plain code blocks (no language) in div.highlight, so the theme's copy button sits on the wrapper and stays put when the block scrolls sideways */ -}}
+{{- if (and (eq .Kind "page") (.Param "ShowCodeCopyButtons")) }}
+<script>
+  document.querySelectorAll('.post-content pre > code').forEach((code) => {
+    const pre = code.parentNode;
+    if (pre.parentNode.classList.contains('highlight') || pre.closest('table')) return;
+    const wrap = document.createElement('div');
+    wrap.className = 'highlight';
+    pre.parentNode.insertBefore(wrap, pre);
+    wrap.appendChild(pre);
+  });
+</script>
+{{- end }}
