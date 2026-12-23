@@ -12,10 +12,7 @@ After my futile attempt to search for bibtex manager for android devices, I ende
 
 <!--more-->
 
-<figure markdown>
-  ![BibTeX Manager](../../assets/images/play-store-bibtex-manager.webp){ width="350" }
-  <figcaption>BibTex Manager</figcaption>
-</figure>
+{{< figure src="/assets/images/play-store-bibtex-manager.webp" alt="BibTeX Manager" caption="BibTex Manager" width="350" align="center" >}}
 
 ## How to setup
 

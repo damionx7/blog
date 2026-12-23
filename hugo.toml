@@ -1,4 +1,4 @@
-baseURL = "https://thedoc.eu.org/"
+baseURL = "https://www.thedoc.eu.org/"
 title = "Albega"
 theme = "PaperMod"
 languageCode = "en"
@@ -29,7 +29,8 @@ enableRobotsTXT = false
   ShowCodeCopyButtons = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
-  ShowToc = true
+  ShowToc = false
+  TocOpen = false
   [params.assets]
     favicon = "/favicon.svg"
   [params.homeInfoParams]
@@ -69,3 +70,7 @@ enableRobotsTXT = false
   name = "About"
   url = "/about/"
   weight = 5
+
+# Class-based code highlighting, so light and dark modes get their own colours
+[markup.highlight]
+  noClasses = false
