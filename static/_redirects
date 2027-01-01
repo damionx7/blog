@@ -1,0 +1,13 @@
+/monitor https://stats.uptimerobot.com/p8BMXHzZvA 301
+/monitor/ https://stats.uptimerobot.com/p8BMXHzZvA 301
+/redirect/studyhelper https://play.google.com/store/apps/details?id=org.eu.thedoc.shelper.studyhelper 301
+/redirect/studyhelper/ https://play.google.com/store/apps/details?id=org.eu.thedoc.shelper.studyhelper 301
+/redirect/zettel-notes https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes 301
+/redirect/zettel-notes/ https://play.google.com/store/apps/details?id=org.eu.thedoc.zettelnotes 301
+/feed_rss_created.xml /blog/index.xml 301
+/blog/category /categories/ 301
+/blog/category/ /categories/ 301
+/fdroid/repo https://f-droid.thedoc.eu.org/repo 301
+/fdroid/repo/ https://f-droid.thedoc.eu.org/repo/ 301
+/blog/category/* /categories/:splat 301
+/fdroid/repo/* https://f-droid.thedoc.eu.org/repo/:splat 301
